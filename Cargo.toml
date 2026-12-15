@@ -1,0 +1,18 @@
+[package]
+name = "zremesher"
+version = "0.1.0"
+edition = "2021"
+description = "ZBrush ZRemesher (EXOSIDE Quad-Remesher v3.1) Rust port — settings, ExoMesh IO, CLI and FFI engine wrapper"
+license = "SEE LICENSE IN README (EXOSIDE-derived, reverse engineered)"
+repository = "https://github.com/hoodiens-cave/zremesher-rs"
+
+[dependencies]
+libloading = "0.8"
+
+[[bin]]
+name = "zremesher"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
